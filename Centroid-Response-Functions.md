@@ -9,6 +9,7 @@ This function will vary with seeing, and is different on the white-light calibra
 We think we should do this with the internal calibration light source.
 
 Our general procedure:
+
 1. Apply tilt to the woofer.
 2. Measure slope response to a specific amount of tilt.
 
